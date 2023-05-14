@@ -1,1 +1,1 @@
-Welcome to the ADGG040PO wiki!
+Bienvenid@s al wiki de ADGG040PO
