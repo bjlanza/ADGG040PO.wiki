@@ -1,5 +1,11 @@
 # NOCIONES BÁSICAS: EL PERFIL DIGITAL.
 
+## 1.0 - Recursos
+
+- [INCIBE - Identidad Digital](https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_ciberseguridad_identidad_online_metad_0.pdf)
+- [INCIBE - Guía de Privacidad](https://www.incibe.es/sites/default/files/docs/guiaprivacidadseguridadinternet.pdf)
+- [INCIBE - Navegadores](https://www.incibe.es/sites/default/files/docs/c13_pdf_rp-fichas-navegadores-web.pdf)
+
 ## 1.1. Identidad Digital
 
 ### 1.1.1 Definición de Identidad Digital
@@ -121,9 +127,65 @@ Recuerda que la seguridad de tus contraseñas y la autenticación no se limita s
 
 #### Cómo construir y mantener una buena reputación digital.
 
+Construir y mantener una buena reputación digital es importante, ya que puede afectar tu imagen personal, profesional y cómo te perciben los demás en el entorno digital. Aquí tienes algunos consejos para construir y mantener una buena reputación digital:  
+
+- 1. Sé auténtico y coherente: Mantén una imagen coherente y auténtica en línea, alineada con tus valores y personalidad. Evita crear una personalidad falsa o actuar de manera inconsistente, ya que esto puede dañar tu reputación a largo plazo.
+
+- 2. Controla tus publicaciones y contenido: Antes de publicar algo en línea, piensa en cómo podría ser percibido por los demás. Evita compartir contenido ofensivo, controvertido o negativo. Sé consciente de las implicaciones de tus publicaciones y considera cómo pueden afectar tu imagen.
+
+- 3. Gestiona tus configuraciones de privacidad: Asegúrate de revisar y ajustar regularmente las configuraciones de privacidad en tus perfiles de redes sociales y otras plataformas en línea. Limita quién puede ver tus publicaciones y controla quién puede etiquetarte en fotos o mencionarte en publicaciones.
+
+- 4. Participa de manera constructiva: Contribuye de manera positiva en comunidades en línea, foros de discusión y otros espacios digitales. Ofrece comentarios constructivos, comparte información útil y participa en conversaciones significativas. Esto ayudará a construir una reputación positiva como una persona informada y respetuosa.
+
+- 5. Mantén relaciones profesionales: Conecta con personas en línea de manera profesional y establece relaciones significativas. Participa en grupos y redes relevantes a tus intereses y profesión. Interactúa con otros profesionales y comparte conocimientos y experiencias para mostrar tu valía y generar una buena reputación en tu campo.
+
+- 6. Gestiona las críticas y conflictos de manera constructiva: Si recibes críticas o enfrentas conflictos en línea, responde de manera calmada y profesional. Evita caer en discusiones públicas o intercambios negativos. Enfoca tus respuestas en la solución y ofrece una perspectiva constructiva.
+
+- 7. Monitorea tu reputación en línea: Realiza búsquedas periódicas de tu nombre en motores de búsqueda para ver qué información se encuentra disponible sobre ti. También puedes configurar alertas de Google para recibir notificaciones cuando se mencione tu nombre en línea. Esto te permitirá estar al tanto de tu reputación y abordar cualquier problema de manera oportuna.
+
+Recuerda que construir una buena reputación digital lleva tiempo y esfuerzo. Es importante ser consciente de tus acciones y cómo pueden afectar tu imagen en línea. Mantén un enfoque positivo y respetuoso en tus interacciones digitales y trabaja continuamente para mantener y mejorar tu reputación en línea.  
+
 #### Consideraciones antes de publicar contenido en línea.
 
+Antes de publicar contenido en línea, es importante considerar algunas cosas para asegurarte de que tus publicaciones sean apropiadas, respetuosas y alineadas con tus objetivos y valores. Aquí tienes algunas consideraciones clave:  
+
+- 1. Reflexiona sobre el propósito de tu publicación: Antes de compartir contenido, pregúntate por qué lo estás compartiendo. ¿Es informativo, inspirador, educativo o entretenido? Asegúrate de que tu publicación tenga un propósito claro y sea relevante para tu audiencia.
+
+- 2. Evalúa el impacto potencial: Considera cómo podría ser percibido tu contenido por otros. ¿Podría ser ofensivo, controvertido o malinterpretado? Reflexiona sobre las posibles consecuencias y cómo tu publicación podría afectar tu imagen o relaciones en línea.
+
+- 3. Verifica la exactitud de la información: Si estás compartiendo información, asegúrate de que sea precisa y confiable. Verifica las fuentes y evita propagar rumores o información falsa que pueda dañar tu credibilidad.
+
+- 4. Protege tu privacidad y la de los demás: No compartas información personal sensible, como números de teléfono, direcciones o datos financieros en tus publicaciones. También respeta la privacidad de los demás y evita etiquetar a personas sin su consentimiento.
+
+- 5. Considera tu audiencia: Piensa en quiénes son tus seguidores o lectores y cómo podrían responder a tu contenido. Adaptar tu mensaje y tono para satisfacer las necesidades e intereses de tu audiencia puede ayudar a generar una mayor participación y evitar malentendidos.
+
+- 6. Mantén un tono respetuoso y constructivo: Evita publicar contenido ofensivo, discriminatorio o difamatorio. Respeta las opiniones de los demás y fomenta una comunicación constructiva en tus interacciones en línea.
+
+- 7. Revisa la gramática y la ortografía: Tómate el tiempo para revisar tu contenido en busca de errores gramaticales o errores ortográficos. Una publicación bien escrita y profesional refleja una imagen más sólida y cuidadosa.
+
+- 8. Observa las normas y políticas de la plataforma: Cada plataforma tiene sus propias normas y políticas de uso. Asegúrate de familiarizarte con estas reglas y cumple con ellas al publicar contenido en esa plataforma.
+
+Al considerar estas pautas antes de publicar contenido en línea, podrás mantener una presencia digital positiva y respetuosa. Recuerda que una vez que algo se publica en línea, puede ser difícil de eliminar o controlar completamente, por lo que es esencial pensar antes de publicar y ser responsable con tu contenido en el entorno digital.  
+
 #### Cómo responder a situaciones de reputación negativa.
+
+Responder adecuadamente a situaciones de reputación negativa es crucial para proteger y gestionar tu imagen en línea. Aquí tienes algunos consejos sobre cómo abordar este tipo de situaciones de manera efectiva:  
+
+- 1. Mantén la calma y evalúa la situación: Antes de responder, tómate un momento para calmarte y analizar la situación. Comprende el alcance del problema y la naturaleza de las críticas o comentarios negativos.
+
+- 2. No ignores ni borres los comentarios negativos: Ignorar o eliminar los comentarios negativos puede empeorar la situación y generar más desconfianza. En lugar de eso, afronta los problemas de manera proactiva y muestra que estás comprometido con resolver cualquier inquietud.
+
+- 3. Responde de manera rápida y profesional: Es importante responder de manera oportuna para demostrar que tomas en serio las preocupaciones de las personas. Mantén un tono profesional y respetuoso en tus respuestas, incluso si los comentarios son injustos o desagradables.
+
+- 4. Escucha activamente y muestra empatía: Demuestra que te preocupas por las preocupaciones de las personas y que tomas en serio sus puntos de vista. Escucha atentamente lo que están diciendo y responde de manera empática, reconociendo sus inquietudes.
+
+- 5. Proporciona una solución o una explicación: Si es posible, ofrece una solución o una explicación clara para abordar las preocupaciones planteadas. Proporciona información precisa y útil que pueda ayudar a aclarar malentendidos o resolver problemas.
+
+- 6. Lleva la conversación a un entorno privado: Si la situación es más compleja o delicada, considera llevar la conversación a un entorno privado, como un correo electrónico o un mensaje directo. Esto te permite abordar la situación de manera más personalizada y resolver el problema de manera más efectiva.
+
+- 7. Aprende de la experiencia: Toma cada situación de reputación negativa como una oportunidad de aprendizaje. Evalúa lo sucedido y considera si hay áreas en las que puedes mejorar. Utiliza la retroalimentación recibida para fortalecer tu imagen y tu enfoque en línea.
+
+Recuerda que es importante mantener la compostura y responder de manera profesional y respetuosa en todo momento. No te involucres en discusiones acaloradas o negativas, ya que esto puede dañar aún más tu reputación. Siempre trata de convertir una situación negativa en una oportunidad para demostrar tu compromiso con la resolución de problemas y la mejora continua.  
 
 ### 1.1.5 Riesgos y Amenazas en la Identidad Digital
 
@@ -131,11 +193,86 @@ Recuerda que la seguridad de tus contraseñas y la autenticación no se limita s
 
 #### Cómo reconocer y prevenir situaciones de riesgo en línea.
 
+La identificación de riesgos comunes en línea es fundamental para protegerse a sí mismo y mantenerse seguro en el entorno digital. Aquí tienes algunos riesgos comunes que debes tener en cuenta:
+
+- 1. Phishing: El phishing es una técnica utilizada por ciberdelincuentes para engañarte y obtener información confidencial, como contraseñas o datos financieros. Se hacen pasar por entidades legítimas a través de correos electrónicos, mensajes de texto o sitios web falsos. Ten cuidado al hacer clic en enlaces sospechosos y evita proporcionar información personal a menos que estés seguro de la autenticidad de la fuente.
+
+- 2. Malware: El malware son programas informáticos maliciosos que se instalan sin tu consentimiento y pueden causar daños en tu dispositivo o robar información personal. Evita descargar archivos de fuentes no confiables, mantén tu software antivirus actualizado y evita hacer clic en enlaces o anuncios sospechosos.
+
+- 3. Robo de identidad: El robo de identidad implica el uso no autorizado de tu información personal, como nombres, números de seguro social o datos financieros, para cometer fraudes. Mantén tus contraseñas seguras, evita compartir información personal sensible en línea y sé cauteloso al proporcionar información a sitios web o personas desconocidas.
+
+- 4. Acoso en línea: El acoso en línea, también conocido como ciberacoso, puede ocurrir a través de plataformas de redes sociales, correos electrónicos o mensajes. Presta atención a comportamientos ofensivos, amenazantes o acosadores en línea y reporta o bloquea a los perpetradores según sea necesario.
+
+- 5. Exposición de información personal: Compartir demasiada información personal en línea puede aumentar el riesgo de robo de identidad o acoso. Asegúrate de limitar la cantidad de información personal que compartes públicamente y revisa las configuraciones de privacidad en tus perfiles de redes sociales y otras plataformas en línea.
+
+- 6. Fraude en línea: El fraude en línea puede ocurrir en diversas formas, como estafas de compras en línea, esquemas de inversión fraudulentos o promociones engañosas. Verifica la autenticidad de los sitios web y las empresas antes de realizar compras en línea y ten precaución al proporcionar información financiera en línea.
+
+- 7. Suplantación de identidad: La suplantación de identidad implica hacerse pasar por otra persona en línea, ya sea a través de perfiles falsos en redes sociales o utilizando información personal de alguien más. Sé cauteloso al aceptar solicitudes de amistad o compartir información personal en línea, especialmente con personas que no conoces personalmente.
+
+- 8. Sexting y difusión no consensuada de imágenes: El sexting se refiere al intercambio de contenido sexualmente explícito a través de mensajes de texto o aplicaciones de mensajería. Existe el riesgo de que estas imágenes o videos sean compartidos sin tu consentimiento, lo que puede tener consecuencias negativas para tu reputación y privacidad. Piensa cuidadosamente antes de compartir contenido íntimo y asegúrate de confiar en la persona con la que lo compartes.
+
+- 9. Exposición a contenido inapropiado: Navegar por Internet puede exponerte a contenido inapropiado o dañino, como violencia, pornografía o material extremista. Establece filtros de contenido en tu navegador y utiliza herramientas de control parental para proteger a ti mismo y a los miembros más jóvenes de tu familia.
+
+- 10. Dependencia de la tecnología y adicción a Internet: Pasar demasiado tiempo en línea puede llevar a una dependencia de la tecnología y a una adicción a Internet. Esto puede afectar negativamente tu salud mental, relaciones y rendimiento académico o laboral. Establece límites de tiempo para el uso de la tecnología y busca un equilibrio saludable entre tu vida en línea y fuera de línea.
+
+- 11. Vigilancia y falta de privacidad en línea: Existe el riesgo de que tus actividades en línea sean monitoreadas y tus datos sean recopilados por gobiernos, empresas y ciberdelincuentes. Utiliza herramientas de seguridad y privacidad, como redes virtuales privadas (VPN), para proteger tu información y asegurarte de navegar de forma segura.
+
+- 12. Riesgos en compras en línea: Al realizar compras en línea, existe el riesgo de ser víctima de estafas, fraudes con tarjetas de crédito o la compra de productos falsificados. Asegúrate de utilizar sitios web seguros y confiables, verifica las opiniones y reseñas de los vendedores y protege tu información financiera al realizar transacciones en línea.
+
+- 13. Riesgos en juegos en línea y redes de juegos: Los juegos en línea pueden exponerte a riesgos como acosadores, contenido inapropiado, intercambio de información personal con desconocidos y estafas. Mantén la comunicación abierta con tus hijos si juegan en línea, establece límites de tiempo y fomenta un entorno seguro y respetuoso.
+
+Recuerda que la educación y la conciencia son fundamentales para evitar estos riesgos. Mantente actualizado sobre las últimas amenazas en línea y toma medidas para proteger tu información personal y seguridad en línea.
+
 ### 1.1.6 Etiqueta y Comportamiento en Línea
 
 #### Normas de conducta y buenos modales en el entorno digital.
 
+En el entorno digital, es importante seguir normas de conducta y practicar buenos modales para promover un ambiente positivo y respetuoso. Aquí tienes algunas normas y consejos de etiqueta digital:
+
+- 1. Sé respetuoso y amable: Trata a los demás en línea con respeto y amabilidad, al igual que lo harías en persona. Evita el uso de lenguaje ofensivo o insultante, y sé considerado con las opiniones y perspectivas de los demás, incluso si no estás de acuerdo con ellos.
+
+- 2. Piensa antes de publicar: Antes de compartir cualquier contenido en línea, piensa en las posibles repercusiones. Asegúrate de que tu contenido sea apropiado, preciso y no cause daño a otros. Evita el cyberbullying, la difamación y la divulgación de información privada sin consentimiento.
+
+- 3. Sé consciente de tu tono y lenguaje: En las interacciones en línea, el tono y el lenguaje pueden ser fácilmente malinterpretados. Utiliza un tono respetuoso y evita el uso excesivo de mayúsculas (que puede interpretarse como gritar) o sarcasmo, ya que pueden generar conflictos o confusiones.
+
+- 4. Respeta la privacidad de los demás: No compartas información personal de otros sin su consentimiento. Respeta la privacidad y confidencialidad de la información compartida en grupos cerrados o conversaciones privadas.
+
+- 5. Utiliza un lenguaje claro y conciso: Comunícate de manera clara y concisa para evitar malentendidos. Utiliza la puntuación y la gramática correctamente para que tus mensajes sean comprensibles y legibles.
+
+- 6. No te involucres en discusiones negativas: Evita participar en discusiones en línea que sean agresivas, ofensivas o improductivas. Si te encuentras en una situación conflictiva, intenta mantener la calma y considera si vale la pena seguir la discusión o si es mejor retirarte de manera educada.
+
+- 7. Sé responsable con el uso de las redes sociales: Utiliza las redes sociales de manera responsable. No compartas información falsa o engañosa, y verifica la autenticidad de las noticias antes de compartirlas. Además, evita el exceso de autorreferencia y narcisismo en tus publicaciones.
+
+- 8. Cita y da crédito adecuadamente: Si compartes contenido de otros, asegúrate de citar y dar crédito correctamente. Respeta los derechos de autor y evita el plagio.
+
+- 9. Mantén la seguridad en línea: Protege tu información personal y la de los demás. Utiliza contraseñas seguras, no compartas tus credenciales de inicio de sesión con otros y ten cuidado al hacer clic en enlaces o descargar archivos adjuntos de fuentes desconocidas.
+
+- 10. Sé un buen modelo a seguir: Como usuario en línea, sé un buen modelo a seguir para otros. Fomenta la positividad, la empatía y la colaboración en tus interacciones en línea.
+
+Al seguir estas normas de conducta y practicar buenos modales en el entorno digital, contribuirás a crear un espacio en línea más respetuoso, seguro y agradable para todos.  
+
+- [Netiqueta - I](https://www.significados.com/netiqueta/)
+- [Netiqueta - Wikipedia](https://es.wikipedia.org/wiki/Netiqueta)
+
 #### Cómo interactuar de manera positiva y respetuosa en redes sociales, foros y otras plataformas en línea.
+
+Interactuar de manera positiva y respetuosa en las redes sociales, foros y otras plataformas en línea es fundamental para construir y mantener una buena reputación digital. A continuación, se presentan algunas recomendaciones sobre cómo hacerlo:  
+
+- 1. Sé respetuoso: Trata a los demás con respeto y cortesía en línea, como lo harías en persona. Evita comentarios ofensivos, groseros o discriminatorios.
+
+- 2. Piensa antes de publicar: Antes de publicar un comentario, una foto o un video, reflexiona sobre cómo podría ser percibido por los demás y si podría causar algún daño o incomodidad.
+
+- 3. Respeta la privacidad de los demás: No publiques información personal o fotos de otras personas sin su consentimiento.
+
+- 4. Sé tolerante: Respeta las opiniones y creencias de los demás, incluso si no las compartes.
+
+- 5. Sé constructivo: En lugar de criticar o atacar a los demás, trata de ser constructivo y ofrecer soluciones o sugerencias.
+
+- 6. Sé honesto: No engañes ni mientas en línea. Mantén la integridad y la honestidad en tus interacciones en línea.
+
+- 7. Sé amable: Comparte mensajes positivos y fomenta el apoyo y la empatía en línea.
+
+En resumen, se trata de seguir las mismas normas de conducta y buenos modales que aplicamos en la vida real, pero adaptadas al entorno digital. Es importante recordar que nuestras acciones en línea tienen un impacto en nuestra reputación y en la percepción que los demás tienen de nosotros, por lo que es fundamental actuar de manera respetuosa y positiva en todo momento.
 
 ### 1.1.7 Herramientas y Recursos para la Gestión de la Identidad Digital
 
